@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suwetha | Founder - THE SHE UNIT</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #0c0c0c;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        nav {
+            position: fixed;
+            width: 100%;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(12px);
+            z-index: 1000;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.3s;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #ff2f92;
+        }
+
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.9)),
+                url('https://images.unsplash.com/photo-1497032628192-86f99bcd76bc') center/cover;
+        }
+
+        .hero img {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ff2f92;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 65px;
+            font-weight: 800;
+            background: linear-gradient(45deg, #ff2f92, #ff0077);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero h3 {
+            margin-top: 5px;
+            font-weight: 400;
+            opacity: 0.8;
+        }
+
+        .hero p {
+            margin-top: 15px;
+            max-width: 650px;
+            opacity: 0.75;
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 14px 35px;
+            border: none;
+            border-radius: 30px;
+            background: linear-gradient(45deg, #ff2f92, #ff0077);
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255, 47, 146, 0.4);
+        }
+
+        section {
+            padding: 100px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 38px;
+            margin-bottom: 50px;
+            color: #ff2f92;
+        }
+
+        .about {
+            display: flex;
+            gap: 60px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .about img {
+            width: 350px;
+            border-radius: 20px;
+        }
+
+        .about-text {
+            flex: 1;
+            line-height: 1.9;
+            font-size: 17px;
+            opacity: 0.9;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            text-align: center;
+        }
+
+        .stat h2 {
+            font-size: 48px;
+            color: #ff2f92;
+        }
+
+        .stat p {
+            opacity: 0.7;
+        }
+
+        .brands {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 40px;
+            align-items: center;
+            text-align: center;
+        }
+
+        .brands img {
+            width: 130px;
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .brands img:hover {
+            transform: scale(1.08);
+        }
+
+        .video-section {
+            text-align: center;
+        }
+
+        .video-wrapper {
+            display: flex;
+            justify-content: center;
+        }
+
+        .video-wrapper iframe {
+            width: 320px;
+            height: 570px;
+            border-radius: 20px;
+            border: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #000;
+            opacity: 0.6;
+        }
+
+        @media(max-width:768px) {
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .about {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">
+            <strong>THE SHE UNIT</strong>
+        </div>
+        <div>
+            <a href="#about">About</a>
+            <a href="#brands">Brands</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <img src="https://ppsnco.com/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-27-at-18.47.38.jpeg"
+            alt="Suwetha">
+        <h1>SUWETHA</h1>
+        <h3>Founder of THE SHE UNIT</h3>
+        <p>Choreographer • Creative Director • Content Creator • Lyricist • 440K+ Followers</p>
+        <a href="https://www.instagram.com/the_she_unit/?hl=en" target="_blank" class="btn">
+            View on Instagram
+        </a>
+    </div>
+
+    <section id="about">
+        <h2 class="section-title">Her Journey</h2>
+        <div class="about">
+            <img src="https://ppsnco.com/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-27-at-18.47.38.jpeg"
+                alt="Suwetha">
+            <div class="about-text">
+                <p>
+                    In 2020, what began as a passion project between seven determined girls turned into a movement.
+                    Suwetha founded THE SHE UNIT not merely as a dance crew, but as a platform for expression,
+                    empowerment, and artistic identity.
+                </p>
+                <br>
+                <p>
+                    Driven by discipline and creative storytelling, she transformed choreography into a powerful
+                    language of influence. Every performance was crafted with intention — blending emotion, precision,
+                    and digital strategy.
+                </p>
+                <br>
+                <p>
+                    As social media began amplifying their art, THE SHE UNIT rapidly built a loyal community of over
+                    440K followers. Their performances became more than entertainment; they became campaigns,
+                    narratives, and brand experiences.
+                </p>
+                <br>
+                <p>
+                    Through collaborations with 40+ leading brands including Hyundai, Twinbirds, Ganapathy Silks, and
+                    iPlanet, Suwetha bridged the gap between performance and promotion — redefining how dance integrates
+                    with marketing.
+                </p>
+                <br>
+                <p>
+                    Today, she stands not only as a choreographer, but as a creative director, lyricist, entrepreneur,
+                    and visionary leader — continuing to shape a future where women lead through art, innovation, and
+                    influence.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="section-title">Impact</h2>
+        <div class="stats">
+            <div class="stat">
+                <h2>440K+</h2>
+                <p>Followers</p>
+            </div>
+            <div class="stat">
+                <h2>40+</h2>
+                <p>Brand Collaborations</p>
+            </div>
+            <div class="stat">
+                <h2>7</h2>
+                <p>Team Members</p>
+            </div>
+            <div class="stat">
+                <h2>Since 2020</h2>
+                <p>Founded</p>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="brands">
+        <h2 class="section-title">Brand Collaborations</h2>
+        <div class="brands">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Hyundai_Motor_Company_logo.svg" alt="Hyundai">
+            <img src="https://twinbirds.co.in/cdn/shop/files/TwinBirds_Logo_1.png?v=1752821946" alt="Twinbirds">
+            <img src="https://sriganapathysilks.com/cdn/shop/files/website_LOGO.png?v=1669554145" alt="Ganapathy Silks">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHWXIPNdXbKSE0eC4wiiIMmO7aTUjuws_4hw&s"
+                alt="iPlanet">
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Let's Collaborate</h2>
+        <p style="text-align:center;">
+            Available for brand collaborations, stage performances & creative direction.
+        </p>
+        <div style="text-align:center; margin-top:20px;">
+            <a href="https://www.instagram.com/the_she_unit/?hl=en" target="_blank" class="btn">
+                DM on Instagram
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        © THE SHE UNIT
+    </footer>
+
+</body>
+
+</html>
